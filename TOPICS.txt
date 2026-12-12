@@ -1,0 +1,7 @@
+adventure
+game
+html5
+point-and-click
+browser-game
+html5-canvas
+javascript
