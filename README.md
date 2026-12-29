@@ -8,8 +8,29 @@ Point-and-click adventure: a boy and his talking cat try to get a red balloon ou
 
 **Play it:** https://oak-tree-balloon.vercel.app
 
-
 ![oak-tree-balloon Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
+        UI["render.js, sim.js"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["resize, begin, rect, door"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Stripe"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Features
 
