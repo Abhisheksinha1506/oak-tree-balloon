@@ -8,6 +8,9 @@ Point-and-click adventure: a boy and his talking cat try to get a red balloon ou
 
 **Play it:** https://oak-tree-balloon.vercel.app
 
+
+![oak-tree-balloon Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Five connected scenes** — street, living room, kitchen, bedroom, and backyard, each with multiple clickable hotspots.
